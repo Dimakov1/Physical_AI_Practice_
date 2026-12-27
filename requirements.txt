@@ -1,0 +1,19 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0+cpu
+torchvision==0.21.0+cpu
+playground==0.1.0
+rsl-rl-lib==5.0.1
+tensordict==0.7.2
+jax==0.6.2
+jaxlib==0.6.2
+mujoco==3.5.0
+mujoco-mjx==3.5.0
+flax==0.10.7
+brax==0.13.0
+optax==0.2.5
+orbax-checkpoint==0.11.23
+chex==0.1.89
+ml-collections==1.1.0
+numpy==2.3.5
+tensorboard==2.22.0
+matplotlib==3.10.8
